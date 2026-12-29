@@ -33,17 +33,6 @@ Make sure you have sufficient memory and system resources. The XRT runtime and X
 - **host/**  
   Contains the host-side code to load the `.xclbin` file and run the accelerator.
 
-## On-Board Evaluation with the Prebuilt Bitstream
-
-The release includes the prebuilt [Alveo U50 bitstream](map_hw_kernel.xclbin) and the [host application source](src/host.cpp) used for on-board evaluation. To run the provided bitstream, set the dataset paths in `src/host.cpp` and run the following commands from the repository root. The run script builds the host application.
-
-```bash
-mkdir -p hlsKernel/output
-cp map_hw_kernel.xclbin hlsKernel/output/
-cd host
-./run_host.sh
-```
-
 ## Build and Run Instructions
 
 1. Navigate to the core source directory:
