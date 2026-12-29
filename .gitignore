@@ -1,0 +1,16 @@
+*.log
+*.xo
+*.prj/
+*.vhdl
+*.dcp
+*.v
+
+src/logs/
+src/.Xil/
+src/.ipcache/
+hlsKernel/build_temp/
+hlsKernel/.ipcache/
+hlsKernel/.Xil/
+hlsKernel/output/
+hlsKernel/report/
+host/build_temp/
