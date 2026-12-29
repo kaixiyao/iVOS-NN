@@ -89,7 +89,7 @@ For questions or issues, please contact the project maintainer.
 
 Supply the same grid and HBM buffers for searches of a given map. After a rebuild,
 pass the new grid to following searches. Clearing map metadata leaves old HBM point
-bytes inaccessible. The first build assumes freshly initialized device state.
+bytes inaccessible. 
 
 Set IVOS_MODE_TEST=1 to exercise repeated rebuild, search-only and search-and-append
 on the same instance in the existing HLS testbench.
