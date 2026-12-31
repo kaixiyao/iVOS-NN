@@ -51,14 +51,14 @@ vitis-run --mode hls --tcl run_hls.tcl
 
 ```bash
 cd ../hlsKernel
-./xo_xclbin.sh
+bash xo_xclbin.sh
 ```
 
 4. Compile and run the host program:
 
 ```bash
 cd ../host
-./run_host.sh
+bash run_host.sh
 ```
 
 One invocation writes four kernel timings and two accuracy checks to **host/run.log**, in this order:
